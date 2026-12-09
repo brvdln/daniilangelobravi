@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScanAlign — 免费 Rhino 插件 — Daniil Angelo Bravi</title>
+  <meta name="description" content="ScanAlign：免费的 Rhino 9 插件，将 3D 扫描与 CAD 模型对齐，用于比较 CAD 与成品零件或两个 CAD 版本。">
+  <link rel="alternate" hreflang="it" href="https://daniilangelobravi.com/scanalign.html">
+  <link rel="alternate" hreflang="en" href="https://daniilangelobravi.com/en/scanalign.html">
+  <link rel="alternate" hreflang="es" href="https://daniilangelobravi.com/es/scanalign.html">
+  <link rel="alternate" hreflang="ru" href="https://daniilangelobravi.com/ru/scanalign.html">
+  <link rel="alternate" hreflang="zh" href="https://daniilangelobravi.com/zh/scanalign.html">
+  <link rel="alternate" hreflang="ja" href="https://daniilangelobravi.com/ja/scanalign.html">
+  <link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/scanalign.html">
+  <link rel="canonical" href="https://daniilangelobravi.com/zh/scanalign.html">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    .sa-wrap { max-width:760px; padding:calc(var(--nav-h) + 48px) 40px 80px; }
+    .sa-wrap h1 { font-size:11px; font-weight:400; letter-spacing:0.25em; text-transform:uppercase; color:var(--text-dim); margin-bottom:24px; }
+    .sa-wrap .sa-title { font-size:28px; font-weight:300; letter-spacing:0.04em; margin-bottom:16px; color:var(--text); }
+    .sa-wrap p, .sa-wrap li { color:var(--text-dim); font-size:13px; line-height:1.8; }
+    .sa-section { margin-top:56px; }
+    .sa-section-title { font-size:11px; font-weight:400; letter-spacing:0.25em; text-transform:uppercase; color:var(--text-dim); margin-bottom:16px; }
+    .sa-wrap ul, .sa-wrap ol { padding-left:18px; }
+    .sa-actions { display:flex; flex-wrap:wrap; gap:16px; margin-top:32px; }
+    .sa-btn { display:inline-block; border:1px solid rgba(255,255,255,0.3); color:var(--text); font-size:10px; letter-spacing:0.2em; text-transform:uppercase; padding:14px 32px; text-decoration:none; transition:border-color 0.2s, background 0.2s; }
+    .sa-btn:hover { border-color:var(--text); background:rgba(255,255,255,0.05); }
+    .sa-btn.main { background:var(--text); color:var(--bg); border-color:var(--text); }
+    .sa-btn.main:hover { background:rgba(255,255,255,0.85); }
+    .sa-wrap a.inline { color:inherit; }
+    .sa-note { font-size:11px !important; letter-spacing:0.05em; margin-top:16px; }
+    @media (max-width:768px) { .sa-wrap { padding:calc(var(--nav-h) + 32px) 20px 60px; } }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">Daniil Angelo Bravi</a>
+  <button class="hamburger" aria-label="菜单"><span></span><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html">首页</a></li>
+    <li><a href="pittura.html">绘画</a></li>
+    <li><a href="disegno.html">素描</a></li>
+    <li><a href="3d.html">3D</a></li>
+    <li><a href="corsi.html">课程</a></li>
+    <li><a href="bio.html">Bio</a></li>
+    <li><a href="contact.html">联系</a></li>
+    <li class="nav-lang"><span class="lang-cur">ZH</span><div class="lang-drop"><a href="../scanalign.html">IT</a><a href="../en/scanalign.html">EN</a><a href="../es/scanalign.html">ES</a><a href="../ru/scanalign.html">RU</a><a href="../ja/scanalign.html">JA</a></div></li>
+  </ul>
+</nav>
+
+<main class="sa-wrap">
+  <h1>3D · Rhino 插件</h1>
+  <p class="sa-title" style="display:flex;align-items:center"><svg class="sa-icon" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true" style="vertical-align:middle;margin-right:12px;flex:none"><circle cx="24" cy="24" r="23" fill="#3577CB"/><circle cx="19" cy="19" r="10.4" fill="none" stroke="#fff" stroke-width="3.2"/><line x1="19" y1="3" x2="19" y2="8.6" stroke="#fff" stroke-width="3.2"/><line x1="3" y1="19" x2="8.6" y2="19" stroke="#fff" stroke-width="3.2"/><circle cx="28" cy="28" r="10.4" fill="none" stroke="#F5C428" stroke-width="3.2"/></svg>ScanAlign</p>
+  <p>免费的 Rhino 9 插件，将 3D 扫描（网格或点云）与原始 CAD 模型对齐，并告诉你两者相差多少。</p>
+
+  <div class="sa-actions">
+    <a class="sa-btn main" href="https://discourse.mcneel.com/t/scanalign-free-plugin-to-compare-cad-with-the-manufactured-part-rhino-9/225279" target="_blank" rel="noopener">免费下载</a>
+    <a class="sa-btn" href="https://www.paypal.me/daniilangelobravi" target="_blank" rel="noopener">捐赠</a>
+  </div>
+  <p class="sa-note">ScanAlign 是免费的。如果它为你节省了时间，你可以自愿捐赠：这有助于维护和更新插件。谢谢！</p>
+  <p class="sa-note">在 McNeel 论坛讨论、获取更新和帮助： <a class="inline" href="https://it.discourse.mcneel.com/t/scanalign-plugin-gratuito-per-confrontare-il-cad-con-il-pezzo-stampato-rhino-9/8795" target="_blank" rel="noopener">意大利语论坛</a> · <a class="inline" href="https://discourse.mcneel.com/t/scanalign-free-plugin-to-compare-cad-with-the-manufactured-part-rhino-9/225279" target="_blank" rel="noopener">英语论坛</a></p>
+
+  <div class="sa-section">
+    <p class="sa-section-title">用途</p>
+    <p>当你有 CAD 文件并想检查实际零件时：</p>
+    <ul>
+      <li>注塑件</li>
+      <li>FDM 或树脂 3D 打印件</li>
+      <li>任何制造并扫描的零件</li>
+      <li>比较两个 CAD 版本，查看改动</li>
+    </ul>
+  </div>
+
+  <div class="sa-section">
+    <p class="sa-section-title">工作原理</p>
+    <ol>
+      <li>选择 TARGET（保持不动，通常是 CAD）。</li>
+      <li>选择 SOURCE（移动，通常是扫描）。</li>
+      <li>ScanAlign 按形状对齐：刚性对齐，不变形、不缩放。</li>
+      <li>最后显示对齐前后的偏差（RMS、中位数、第 95 百分位）。随时可以恢复上一次对齐。</li>
+    </ol>
+  </div>
+
+  <div class="sa-section">
+    <p class="sa-section-title">安装</p>
+    <p>最简单：在 Rhino 9 中运行 <em>PackageManager</em>，搜索 “ScanAlign” 并点击安装。也可以下载 zip，打开 Rhino 9，使用 <em>PluginManager → 安装…</em> 并选择 <em>ScanAlignRhino.rhp</em>。zip 中包含英文和意大利文说明。</p>
+  </div>
+
+  <div class="sa-section">
+    <p class="sa-section-title">由来</p>
+    <p>当你有 CAD 文件并想与实物零件比较时，它很有用。零件可以是注塑件，也可以是 FDM 或树脂 3D 打印件。只需扫描，ScanAlign 就会把扫描放到 CAD 曲面上，让你立即看到模型与实物相差多少，以及成型是否造成了收缩、翘曲或其他明显变化。</p>
+    <p>它也可以用来比较两个 CAD 模型，例如同一零件的两个修订版本，看看改动有多大。</p>
+    <p>这个想法来自 McNeel 论坛用户 Gigi 推荐的一个 Blender 插件。ScanAlign 在 Claude AI 的帮助下为 Rhino 从零重新开发。</p>
+    <p class="sa-note">问题与更新： <a class="inline" href="https://it.discourse.mcneel.com/t/scanalign-plugin-gratuito-per-confrontare-il-cad-con-il-pezzo-stampato-rhino-9/8795" target="_blank" rel="noopener">意大利语论坛</a> · <a class="inline" href="https://discourse.mcneel.com/t/scanalign-free-plugin-to-compare-cad-with-the-manufactured-part-rhino-9/225279" target="_blank" rel="noopener">英语论坛</a> · <a class="inline" href="contact.html">联系</a></p>
+  </div>
+</main>
+
+<footer>
+  <p class="footer-copy">&copy; Daniil Angelo Bravi 2025 &nbsp;&middot;&nbsp; <a href="cookie-policy.html" style="color:inherit;text-decoration:none">Cookie政策</a> &nbsp;&middot;&nbsp; <a href="privacy-policy.html" style="color:inherit;text-decoration:none">隐私政策</a> &nbsp;&middot;&nbsp; <a href="return-policy.html" style="color:inherit;text-decoration:none">退货政策</a> &nbsp;&middot;&nbsp; <a href="valutazione.html" style="color:inherit;text-decoration:none">定价标准</a></p>
+  <div class="footer-social">
+    <a href="https://www.instagram.com/brvdln/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.youtube.com/@brvdln/" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://discourse.mcneel.com/u/brvdln/activity/portfolio" target="_blank" rel="noopener">McNeel Forum</a>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+<script data-goatcounter="https://rabbitbravi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

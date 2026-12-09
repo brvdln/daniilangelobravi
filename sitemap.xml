@@ -749,6 +749,63 @@
   <!-- SCANALIGN — solo IT -->
   <url>
     <loc>https://daniilangelobravi.com/scanalign.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"       href="https://daniilangelobravi.com/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="en"       href="https://daniilangelobravi.com/en/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="es"       href="https://daniilangelobravi.com/es/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ru"       href="https://daniilangelobravi.com/ru/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="zh"       href="https://daniilangelobravi.com/zh/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ja"       href="https://daniilangelobravi.com/ja/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/scanalign.html"/>
+  </url>
+  <url>
+    <loc>https://daniilangelobravi.com/en/scanalign.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"       href="https://daniilangelobravi.com/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="en"       href="https://daniilangelobravi.com/en/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="es"       href="https://daniilangelobravi.com/es/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ru"       href="https://daniilangelobravi.com/ru/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="zh"       href="https://daniilangelobravi.com/zh/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ja"       href="https://daniilangelobravi.com/ja/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/scanalign.html"/>
+  </url>
+  <url>
+    <loc>https://daniilangelobravi.com/es/scanalign.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"       href="https://daniilangelobravi.com/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="en"       href="https://daniilangelobravi.com/en/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="es"       href="https://daniilangelobravi.com/es/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ru"       href="https://daniilangelobravi.com/ru/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="zh"       href="https://daniilangelobravi.com/zh/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ja"       href="https://daniilangelobravi.com/ja/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/scanalign.html"/>
+  </url>
+  <url>
+    <loc>https://daniilangelobravi.com/ru/scanalign.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"       href="https://daniilangelobravi.com/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="en"       href="https://daniilangelobravi.com/en/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="es"       href="https://daniilangelobravi.com/es/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ru"       href="https://daniilangelobravi.com/ru/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="zh"       href="https://daniilangelobravi.com/zh/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ja"       href="https://daniilangelobravi.com/ja/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/scanalign.html"/>
+  </url>
+  <url>
+    <loc>https://daniilangelobravi.com/zh/scanalign.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"       href="https://daniilangelobravi.com/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="en"       href="https://daniilangelobravi.com/en/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="es"       href="https://daniilangelobravi.com/es/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ru"       href="https://daniilangelobravi.com/ru/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="zh"       href="https://daniilangelobravi.com/zh/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ja"       href="https://daniilangelobravi.com/ja/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/scanalign.html"/>
+  </url>
+  <url>
+    <loc>https://daniilangelobravi.com/ja/scanalign.html</loc>
+    <xhtml:link rel="alternate" hreflang="it"       href="https://daniilangelobravi.com/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="en"       href="https://daniilangelobravi.com/en/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="es"       href="https://daniilangelobravi.com/es/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ru"       href="https://daniilangelobravi.com/ru/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="zh"       href="https://daniilangelobravi.com/zh/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="ja"       href="https://daniilangelobravi.com/ja/scanalign.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/scanalign.html"/>
   </url>
 
 </urlset>

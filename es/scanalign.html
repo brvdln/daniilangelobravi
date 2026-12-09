@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScanAlign — plug-in gratuito para Rhino — Daniil Angelo Bravi</title>
+  <meta name="description" content="ScanAlign: plug-in gratuito para Rhino 9 que alinea un escaneo 3D con el modelo CAD para comparar el CAD con la pieza fabricada o dos versiones CAD.">
+  <link rel="alternate" hreflang="it" href="https://daniilangelobravi.com/scanalign.html">
+  <link rel="alternate" hreflang="en" href="https://daniilangelobravi.com/en/scanalign.html">
+  <link rel="alternate" hreflang="es" href="https://daniilangelobravi.com/es/scanalign.html">
+  <link rel="alternate" hreflang="ru" href="https://daniilangelobravi.com/ru/scanalign.html">
+  <link rel="alternate" hreflang="zh" href="https://daniilangelobravi.com/zh/scanalign.html">
+  <link rel="alternate" hreflang="ja" href="https://daniilangelobravi.com/ja/scanalign.html">
+  <link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/scanalign.html">
+  <link rel="canonical" href="https://daniilangelobravi.com/es/scanalign.html">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    .sa-wrap { max-width:760px; padding:calc(var(--nav-h) + 48px) 40px 80px; }
+    .sa-wrap h1 { font-size:11px; font-weight:400; letter-spacing:0.25em; text-transform:uppercase; color:var(--text-dim); margin-bottom:24px; }
+    .sa-wrap .sa-title { font-size:28px; font-weight:300; letter-spacing:0.04em; margin-bottom:16px; color:var(--text); }
+    .sa-wrap p, .sa-wrap li { color:var(--text-dim); font-size:13px; line-height:1.8; }
+    .sa-section { margin-top:56px; }
+    .sa-section-title { font-size:11px; font-weight:400; letter-spacing:0.25em; text-transform:uppercase; color:var(--text-dim); margin-bottom:16px; }
+    .sa-wrap ul, .sa-wrap ol { padding-left:18px; }
+    .sa-actions { display:flex; flex-wrap:wrap; gap:16px; margin-top:32px; }
+    .sa-btn { display:inline-block; border:1px solid rgba(255,255,255,0.3); color:var(--text); font-size:10px; letter-spacing:0.2em; text-transform:uppercase; padding:14px 32px; text-decoration:none; transition:border-color 0.2s, background 0.2s; }
+    .sa-btn:hover { border-color:var(--text); background:rgba(255,255,255,0.05); }
+    .sa-btn.main { background:var(--text); color:var(--bg); border-color:var(--text); }
+    .sa-btn.main:hover { background:rgba(255,255,255,0.85); }
+    .sa-wrap a.inline { color:inherit; }
+    .sa-note { font-size:11px !important; letter-spacing:0.05em; margin-top:16px; }
+    @media (max-width:768px) { .sa-wrap { padding:calc(var(--nav-h) + 32px) 20px 60px; } }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">Daniil Angelo Bravi</a>
+  <button class="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="pittura.html">Pintura</a></li>
+    <li><a href="disegno.html">Dibujo</a></li>
+    <li><a href="3d.html">3D</a></li>
+    <li><a href="corsi.html">Cursos</a></li>
+    <li><a href="bio.html">Bio</a></li>
+    <li><a href="contact.html">Contacto</a></li>
+    <li class="nav-lang"><span class="lang-cur">ES</span><div class="lang-drop"><a href="../scanalign.html">IT</a><a href="../en/scanalign.html">EN</a><a href="../ru/scanalign.html">RU</a><a href="../zh/scanalign.html">ZH</a><a href="../ja/scanalign.html">JA</a></div></li>
+  </ul>
+</nav>
+
+<main class="sa-wrap">
+  <h1>3D · Plug-in de Rhino</h1>
+  <p class="sa-title" style="display:flex;align-items:center"><svg class="sa-icon" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true" style="vertical-align:middle;margin-right:12px;flex:none"><circle cx="24" cy="24" r="23" fill="#3577CB"/><circle cx="19" cy="19" r="10.4" fill="none" stroke="#fff" stroke-width="3.2"/><line x1="19" y1="3" x2="19" y2="8.6" stroke="#fff" stroke-width="3.2"/><line x1="3" y1="19" x2="8.6" y2="19" stroke="#fff" stroke-width="3.2"/><circle cx="28" cy="28" r="10.4" fill="none" stroke="#F5C428" stroke-width="3.2"/></svg>ScanAlign</p>
+  <p>Plug-in gratuito para Rhino 9 que alinea un escaneo 3D (malla o nube de puntos) con el modelo CAD original y te dice cuánto se desvían.</p>
+
+  <div class="sa-actions">
+    <a class="sa-btn main" href="https://discourse.mcneel.com/t/scanalign-free-plugin-to-compare-cad-with-the-manufactured-part-rhino-9/225279" target="_blank" rel="noopener">Descargar gratis</a>
+    <a class="sa-btn" href="https://www.paypal.me/daniilangelobravi" target="_blank" rel="noopener">Hacer una donación</a>
+  </div>
+  <p class="sa-note">ScanAlign es gratuito. Si te ahorra tiempo puedes dejar una donación libre: ayuda a mantenerlo y actualizarlo. ¡Gracias!</p>
+  <p class="sa-note">Debate, novedades y ayuda en el foro de McNeel: <a class="inline" href="https://it.discourse.mcneel.com/t/scanalign-plugin-gratuito-per-confrontare-il-cad-con-il-pezzo-stampato-rhino-9/8795" target="_blank" rel="noopener">foro italiano</a> · <a class="inline" href="https://discourse.mcneel.com/t/scanalign-free-plugin-to-compare-cad-with-the-manufactured-part-rhino-9/225279" target="_blank" rel="noopener">foro inglés</a></p>
+
+  <div class="sa-section">
+    <p class="sa-section-title">Para qué sirve</p>
+    <p>Cuando tienes el archivo CAD y quieres comprobar la pieza real:</p>
+    <ul>
+      <li>piezas moldeadas por inyección</li>
+      <li>impresiones 3D de filamento o resina</li>
+      <li>cualquier pieza fabricada y escaneada</li>
+      <li>comparar dos versiones CAD para ver qué ha cambiado</li>
+    </ul>
+  </div>
+
+  <div class="sa-section">
+    <p class="sa-section-title">Cómo funciona</p>
+    <ol>
+      <li>Seleccionas el TARGET (queda fijo, normalmente el CAD).</li>
+      <li>Seleccionas el SOURCE (se mueve, normalmente el escaneo).</li>
+      <li>ScanAlign lo alinea por forma: alineación rígida, sin deformar ni escalar.</li>
+      <li>Al final ves la desviación antes y después (RMS, mediana, percentil 95). Siempre puedes restaurar la última alineación.</li>
+    </ol>
+  </div>
+
+  <div class="sa-section">
+    <p class="sa-section-title">Instalación</p>
+    <p>Lo más sencillo: en Rhino 9 ejecuta <em>PackageManager</em>, busca “ScanAlign” y pulsa Instalar. O descarga el zip, abre Rhino 9 y usa <em>PluginManager → Instalar…</em> eligiendo <em>ScanAlignRhino.rhp</em>. El zip incluye instrucciones en inglés e italiano.</p>
+  </div>
+
+  <div class="sa-section">
+    <p class="sa-section-title">Origen</p>
+    <p>Es útil cuando tienes el archivo CAD y quieres compararlo con la pieza física. La pieza puede ser moldeada por inyección o una impresión 3D de filamento o resina. Basta con escanearla y ScanAlign coloca el escaneo sobre la superficie CAD. Así ves enseguida cuánto difieren el modelo y el objeto real, y si el moldeo ha causado contracciones, deformaciones o cambios importantes.</p>
+    <p>También se puede usar para comparar dos modelos CAD entre sí, por ejemplo dos revisiones de la misma pieza, y ver cuánto ha cambiado.</p>
+    <p>La idea viene de un add-on de Blender sugerido por Gigi en el foro de McNeel. ScanAlign se ha rehecho desde cero para Rhino con la ayuda de Claude AI.</p>
+    <p class="sa-note">Preguntas y novedades: <a class="inline" href="https://it.discourse.mcneel.com/t/scanalign-plugin-gratuito-per-confrontare-il-cad-con-il-pezzo-stampato-rhino-9/8795" target="_blank" rel="noopener">foro italiano</a> · <a class="inline" href="https://discourse.mcneel.com/t/scanalign-free-plugin-to-compare-cad-with-the-manufactured-part-rhino-9/225279" target="_blank" rel="noopener">foro inglés</a> · <a class="inline" href="contact.html">contacto</a></p>
+  </div>
+</main>
+
+<footer>
+  <p class="footer-copy">&copy; Daniil Angelo Bravi 2025 &nbsp;&middot;&nbsp; <a href="cookie-policy.html" style="color:inherit;text-decoration:none">Política de Cookies</a> &nbsp;&middot;&nbsp; <a href="privacy-policy.html" style="color:inherit;text-decoration:none">Política de Privacidad</a> &nbsp;&middot;&nbsp; <a href="return-policy.html" style="color:inherit;text-decoration:none">Política de Devoluciones</a> &nbsp;&middot;&nbsp; <a href="valutazione.html" style="color:inherit;text-decoration:none">Valoración</a></p>
+  <div class="footer-social">
+    <a href="https://www.instagram.com/brvdln/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.youtube.com/@brvdln/" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://discourse.mcneel.com/u/brvdln/activity/portfolio" target="_blank" rel="noopener">McNeel Forum</a>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+<script data-goatcounter="https://rabbitbravi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
