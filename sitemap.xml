@@ -746,4 +746,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/valutazione.html"/>
   </url>
 
+  <!-- SCANALIGN — solo IT -->
+  <url>
+    <loc>https://daniilangelobravi.com/scanalign.html</loc>
+  </url>
+
 </urlset>
