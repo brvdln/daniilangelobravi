@@ -375,6 +375,7 @@
   </url>
 
   <!-- CORSI — 6 lingue -->
+  <!-- CORSI NASCOSTO (10/12/2026)
   <url>
     <loc>https://daniilangelobravi.com/corsi.html</loc>
     <xhtml:link rel="alternate" hreflang="it"        href="https://daniilangelobravi.com/corsi.html"/>
@@ -385,6 +386,8 @@
     <xhtml:link rel="alternate" hreflang="ja"        href="https://daniilangelobravi.com/ja/corsi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/corsi.html"/>
   </url>
+  -->
+  <!-- CORSI NASCOSTO (10/12/2026)
   <url>
     <loc>https://daniilangelobravi.com/en/corsi.html</loc>
     <xhtml:link rel="alternate" hreflang="it"        href="https://daniilangelobravi.com/corsi.html"/>
@@ -395,6 +398,8 @@
     <xhtml:link rel="alternate" hreflang="ja"        href="https://daniilangelobravi.com/ja/corsi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/corsi.html"/>
   </url>
+  -->
+  <!-- CORSI NASCOSTO (10/12/2026)
   <url>
     <loc>https://daniilangelobravi.com/es/corsi.html</loc>
     <xhtml:link rel="alternate" hreflang="it"        href="https://daniilangelobravi.com/corsi.html"/>
@@ -405,6 +410,8 @@
     <xhtml:link rel="alternate" hreflang="ja"        href="https://daniilangelobravi.com/ja/corsi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/corsi.html"/>
   </url>
+  -->
+  <!-- CORSI NASCOSTO (10/12/2026)
   <url>
     <loc>https://daniilangelobravi.com/ru/corsi.html</loc>
     <xhtml:link rel="alternate" hreflang="it"        href="https://daniilangelobravi.com/corsi.html"/>
@@ -415,6 +422,8 @@
     <xhtml:link rel="alternate" hreflang="ja"        href="https://daniilangelobravi.com/ja/corsi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/corsi.html"/>
   </url>
+  -->
+  <!-- CORSI NASCOSTO (10/12/2026)
   <url>
     <loc>https://daniilangelobravi.com/zh/corsi.html</loc>
     <xhtml:link rel="alternate" hreflang="it"        href="https://daniilangelobravi.com/corsi.html"/>
@@ -425,6 +434,8 @@
     <xhtml:link rel="alternate" hreflang="ja"        href="https://daniilangelobravi.com/ja/corsi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/corsi.html"/>
   </url>
+  -->
+  <!-- CORSI NASCOSTO (10/12/2026)
   <url>
     <loc>https://daniilangelobravi.com/ja/corsi.html</loc>
     <xhtml:link rel="alternate" hreflang="it"        href="https://daniilangelobravi.com/corsi.html"/>
@@ -435,6 +446,7 @@
     <xhtml:link rel="alternate" hreflang="ja"        href="https://daniilangelobravi.com/ja/corsi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daniilangelobravi.com/corsi.html"/>
   </url>
+  -->
 
   <!-- CONTACT — 6 lingue -->
   <url>
